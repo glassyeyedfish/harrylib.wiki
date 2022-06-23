@@ -40,8 +40,8 @@ enum {
 The single window used for rendering.
 ```c
 typedef struct {
-- SDL_Window* window
-- SDL_Renderer* renderer
+    SDL_Window* window
+    SDL_Renderer* renderer
 } Window;
 ```
 
