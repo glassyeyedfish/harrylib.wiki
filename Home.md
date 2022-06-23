@@ -1,4 +1,4 @@
-This wiki has docs (tutorials are also planned) for my little slice of the gamedev space.
+This wiki has documentation (tutorials are also planned) for my little slice of the game dev space.
 
-## Core Module
+### Core Module
 The beating heart of the library. It provides logging, windowing, and input.
