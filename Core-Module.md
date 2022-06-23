@@ -38,9 +38,16 @@ enum {
 
 ### Window
 The single window used for rendering.
+```c
+typedef struct {
 - SDL_Window* window
 - SDL_Renderer* renderer
+} Window;
 
 ### Texture
 Used to store texture data.
-- SDL_Texture* texture
+```c
+typedef struct {
+    SDL_Texture* texture;
+} Texture;
+```
