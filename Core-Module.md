@@ -43,6 +43,7 @@ typedef struct {
 - SDL_Window* window
 - SDL_Renderer* renderer
 } Window;
+```
 
 ### Texture
 Used to store texture data.
