@@ -1,4 +1,4 @@
-# HarryLib Wiki!
+This wiki has docs (tutorials are also planned) for my little slice of the gamedev space.
 
 ## Core Module
-A thin layer over SDL that provides logging, windowing, and input for games.
+The beating heart of the library. It provides logging, windowing, and input.
