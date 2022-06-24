@@ -35,7 +35,13 @@ enum {
 
 ## Structs
 
-Work in progress.
+### Color
+A tuple of unsigned chars that represent color.
+```c
+typedef struct {
+    unsigned char r, g, b, a;
+} Color;
+```
 
 # Functions
 
