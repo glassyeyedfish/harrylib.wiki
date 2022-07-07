@@ -86,16 +86,24 @@ bool windowShouldClose(void);
 ## Input
 
 ### Poll Events
+Polls for events and updates the internal input state. Intended to be called at the beginning of the game loop.
+```c
 void pollEvents(void);
+`
+
+### Key Pressing
+Functions that return true if the specified key (see Enums abo
 bool isKeyDown(uint32_t key);
 bool isKeyPressed(uint32_t key);
 bool isKeyUp(uint32_t key);
 bool isKeyReleased(uint32_t key);
 
+## Drawing Basics
 void beginDrawing(void);
 void endDrawing(void);
 void clearBackground(Color color);
 bool setDrawScale(uint32_t x, uint32_t y);
 
+## Time Utility
 double getDeltaTime(void);
 uint32_t getFPS(void);
