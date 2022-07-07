@@ -118,7 +118,12 @@ Clears the entire screen with the specified `color`.
 ```c
 void clearWindow(Color color);
 ```
+
+### Set Draw Scale
+Takes a positive integer `x` and `y` and scales the drawings inside the window by this amount. Useful for pixel art games that need to blow up a lower resolution. Assumed to scale using nearest neighbor, but this is untested.
+```c
 bool setDrawScale(uint32_t x, uint32_t y);
+```
 
 ## Time Utility
 double getDeltaTime(void);
