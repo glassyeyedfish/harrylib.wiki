@@ -36,10 +36,10 @@ enum {
 ## Structs
 
 ### Color
-A tuple of unsigned chars that represent color.
+A tuple of unsigned 8-bit integers that represent color.
 ```c
 typedef struct {
-    unsigned char r, g, b, a;
+    uint8_t r, g, b, a;
 } Color;
 ```
 
@@ -120,7 +120,7 @@ void clearWindow(Color color);
 ```
 
 ### Set Draw Scale
-Takes a positive integer `x` and `y` and scales the drawings inside the window by this amount. Useful for pixel art games that need to blow up a lower resolution. Assumed to scale using nearest neighbor, but this is untested.
+Takes an unsigned integer `x` and `y` and scales the drawings inside the window by this amount. Useful for pixel art games that need to blow up a lower resolution. Assumed to scale using nearest neighbor, but this is untested.
 ```c
 bool setDrawScale(uint32_t x, uint32_t y);
 ```
