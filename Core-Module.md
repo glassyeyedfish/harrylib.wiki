@@ -126,5 +126,10 @@ bool setDrawScale(uint32_t x, uint32_t y);
 ```
 
 ## Time Utility
-double getDeltaTime(void);
+
+### Get Delta Time
+uint64_t getDeltaTime(void);
+
+### Get Frames per Second
+Returns an
 uint32_t getFPS(void);
